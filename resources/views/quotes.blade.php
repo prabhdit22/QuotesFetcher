@@ -213,7 +213,7 @@
                     quoteInput.value = '';
                     authorInput.value = '';
                 } else {
-                    const errors = data.errors ? Object.values(data.errors).flat().join(' ') : data.message;
+                    const errors = data.errors ? data.errors : data.message;
                     showToast(errors || 'Validation failed.', 'error');
                 }
             } catch {
